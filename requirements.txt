@@ -1,0 +1,10 @@
+streamlit>=1.40
+scikit-learn>=1.3
+pandas>=2.0
+numpy>=1.24
+joblib>=1.3
+plotly>=5.18
+pdfplumber>=0.10
+pypdf>=4.0
+# Optional, only if you switch the database to MySQL (set TRUTHLENS_DB=mysql):
+# pymysql>=1.1
